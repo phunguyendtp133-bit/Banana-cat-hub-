@@ -1,0 +1,4 @@
+getgenv().color = Color3.fromRGB(0, 0, 0) 
+getgenv().logo = "rbxassetid://5009915795"
+getgenv().name = "Banana Cat Hub" 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Teddyseetink/Haidepzai/refs/heads/main/banana.lua"))()
